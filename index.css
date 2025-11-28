@@ -1,0 +1,111 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: aquamarine;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+}
+.menu {
+    width: 15%;
+    background-image: url('imagem-menu.jpg');
+    background-size: cover;
+    max-width: 1000px;
+    background-color: rgb(109, 18, 18);
+    padding: 10px 20px 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 16px;
+
+}
+
+.li {
+    margin-bottom: 10px;
+    background-color: rgb(36, 6, 6);
+    transition: background-color 0.3s, color 0.3s;
+
+}
+li:hover {
+    background-color: rgb(255, 170, 170);
+    color: rgb(167, 0, 0);
+    cursor: pointer;
+}
+.header {
+    background-color: rgb(255, 255, 255);
+    min-height: 150px;
+    background-image: url('imagem_header.jpg');
+    background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(255, 24, 24);
+    font-size: 30px;
+    text-align: center;
+    padding-top: 50px;
+    
+    
+}
+.header_sobre {
+    background-color: rgb(255, 255, 255);
+    min-height: 150px;
+    background-image: url('imagem_header2.jpg');
+    background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(255, 24, 24);
+    font-size: 30px;
+    text-align: center;
+    padding-top: 50px;
+    
+    
+}
+.header_atendimento {
+    background-color: rgb(255, 255, 255);
+    min-height: 150px;
+    background-image: url('Atendimento.jpg');
+    background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(255, 24, 24);
+    font-size: 30px;
+    text-align: center;
+    padding-top: 50px;
+    
+    
+}
+.header_contato {
+    background-color: rgb(255, 255, 255);
+    min-height: 150px;
+    background-image: url('imagem_header_contato.jpg');
+    background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(255, 24, 24);
+    font-size: 30px;
+    text-align: center;
+    padding-top: 50px;
+    
+    
+}
+
+.content {
+    background-color: rgb(255, 255, 255);
+    min-height: 300px;
+    padding: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.footer {
+    background-color: rgb(99, 56, 240);
+    min-height: 150px;
+    background-image: url('imagem-footer.jpg');
+    background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
